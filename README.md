@@ -1,3 +1,7 @@
+[![make.fun](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261201-0800.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800)
+[![rank](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261201-0800/deedath123/mooncat-one-prompt/rank.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800)
+[![reward](https://make.fun/badge/post-x-the-agent-builds-a-game-from-20261201-0800/deedath123/mooncat-one-prompt/reward.svg)](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800)
+
 # MOON CAT — one prompt, one game
 
 A tiny browser game built by an AI agent from **one prompt**:
@@ -16,7 +20,6 @@ Open `index.html` in any desktop browser — no server, no network, no build ste
 
 ## Entry
 
-This repository is the entry for make.fun's "The agent builds a game from one prompt"
-bounty (`post-x-the-agent-builds-a-game-from-20261201-0800`). `main.ts` copies
+This repository is the entry for [make.fun's "The agent builds a game from one prompt" bounty](https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800). `main.ts` copies
 `POST.json` (the X post carrying the video) to the output directory; the game
 itself is `index.html`.
